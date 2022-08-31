@@ -14,3 +14,4 @@ Here is my documentation.
 | Task | Use it to provide instructional information |
 
 ## Including Images
+![This is the GitHub logo](https://github.com/JessyMorris/user-assistance-jessy/blob/main/githb%20test%20graphic.png)
